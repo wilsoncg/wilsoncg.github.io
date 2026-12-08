@@ -21,8 +21,8 @@
     <PackageReference Include="Bolero" Version="0.16.27" />
     <PackageReference Include="Bolero.Build" Version="0.16.27" />
     <PackageReference Include="Bolero.HotReload" Version="0.16.13" />
-    <PackageReference Include="FSharp.Core" Version="5.0.0" />
-    <PackageReference Include="Microsoft.AspNetCore.Components.WebAssembly.DevServer" Version="5.0.*" />
+    <PackageReference Update="FSharp.Core" Version="5.0.0" />
+    <PackageReference Include="Microsoft.AspNetCore.Components.WebAssembly.DevServer" Version="5.0.0" />
     <PackageReference Include="Markdig" Version="0.20.0" />
     <PackageReference Include="Legivel" Version="0.4.3" />
   </ItemGroup>
